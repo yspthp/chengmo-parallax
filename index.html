@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>成魔 | 2.5D 舞台視差場景</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&family=Ma+Shan+Zheng&family=Yuji+Boku&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div id="stage-loader" class="stage-loader" aria-hidden="true">
+    <span class="loader-mark">幻境載入中</span>
+  </div>
+
+  <div class="scroll-track" aria-hidden="true"></div>
+
+  <main class="stage" aria-label="成魔 2.5D 舞台視差場景">
+    <div id="scene-frame" class="scene-frame">
+      <img
+        id="layer-bg"
+        class="layer layer-bg"
+        src="./assets/layers/s1-bg-3840.webp"
+        alt=""
+        width="3840"
+        height="2160"
+      >
+      <img
+        id="layer-mid"
+        class="layer layer-mid"
+        src="./assets/layers/s1-mid-3840.webp"
+        alt=""
+        width="3840"
+        height="2160"
+      >
+
+      <div id="cover-title-layer" class="cover-title-layer">
+        <h1 class="cover-title">成魔</h1>
+      </div>
+
+      <img
+        id="layer-subject"
+        class="layer layer-subject"
+        src="./assets/layers/s1-subject-3840.webp"
+        alt="紅黑薄紗古風舞者"
+        width="3840"
+        height="2160"
+      >
+      <img
+        id="layer-near"
+        class="layer layer-near"
+        src="./assets/layers/s1-near-3840.webp"
+        alt=""
+        width="3840"
+        height="2160"
+      >
+    </div>
+
+    <section class="copy-overlay" aria-label="詩詞題字與導覽">
+      <div id="cover-verse-block" class="copy-block cover-verse-block">
+        <p class="verse-line">既孽根深重，道行微淺，</p>
+        <p class="verse-line verse-highlight">為愛<span class="song-title-mark">《成魔》</span>，又有何妨？</p>
+        <p class="verse-line">若再無渡我之佛，便作護她之魔。</p>
+      </div>
+
+      <div id="closing-copy-block" class="copy-block closing-copy-block" aria-hidden="true">
+        <h2 class="closing-heading">為愛<span class="song-title-mark">《成魔》</span></h2>
+        <p class="closing-body">既孽根深重，道行微淺，為愛成魔，又有何妨？若再無渡我之佛，便作護她之魔。</p>
+        <div class="closing-actions">
+          <button id="back-to-top-btn" class="action-btn" type="button">回到初見</button>
+        </div>
+      </div>
+    </section>
+
+    <header id="corner-header" class="corner-header" inert>
+      <button id="wordmark-btn" class="brand-mark" type="button">成魔</button>
+      <div class="header-actions">
+        <button id="gyro-header-btn" class="header-cta" type="button" hidden>體感視差</button>
+      </div>
+    </header>
+  </main>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
